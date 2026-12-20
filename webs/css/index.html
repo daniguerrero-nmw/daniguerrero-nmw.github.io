@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head><meta name="robots" content="noindex, nofollow, noarchive, noimageindex"><meta name="referrer" content="same-origin">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS. Krankenkasse &amp; Gesundheitspartnerin. – Gestaltungsvorschlag (inoffiziell)</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;500;700&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 12h8m-3.5-3.5L16 12l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3h3l1.5 4.5-2 1.3a12 12 0 0 0 6.1 6.1l1.3-2L21 14.4v3A2.6 2.6 0 0 1 18.4 20 15.4 15.4 0 0 1 4 5.6 2.6 2.6 0 0 1 6.6 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mobile" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="logo" viewBox="0 0 68 29"><g fill="#00A4E0"><path d="M36.93 23.69c-2.23 0-4.49-1.46-6.07-2.51a8.54 8.54 0 0 0-4.86-1.7c-1.8.07-3.55.67-5 1.74-1.79 1.09-3.57 2.39-7 2.39-5.83 0-9.15-4-9.15-9.56a8.923 8.923 0 0 1 8.54-9.3c.15-.01.31-.01.46-.01 2.68-.14 5.31.78 7.33 2.55l2.67-3.81c-2.8-2.34-6.35-3.57-10-3.48C6.3-.1.1 5.93 0 13.48v.57c0 8.34 5.71 14.3 14 14.3 2.77-.03 5.47-.84 7.79-2.35 1.33-.85 2.59-1.87 4-1.87s2.14.49 3.92 1.67 4.13 2.55 6.81 2.55c2.67-.02 5.24-1 7.25-2.76l-2.64-3.4a6.403 6.403 0 0 1-4.2 1.5z"/><path d="m60.54 12.51-3-1.25c-2.39-1-3.92-1.66-3.92-3.48s1.7-3.29 4.85-3.29c1.98.05 3.89.75 5.43 2l2.59-3.56A13.41 13.41 0 0 0 58.07 0c-5.22 0-9.15 3.4-9.15 8.1 0 3.81 3.16 5.87 6 7.13l1.78.77c3.93 1.7 5.71 2.34 5.71 4.45 0 1.78-1.66 3.28-4.86 3.28-3.64 0-6.23-2.19-8.5-4.94-3.16-3.64-5.31-5.43-10-6.76-5-1.38-6.4-2.31-6.4-4.25 0-1.79 1.7-3.29 4.86-3.29 1.98.05 3.88.76 5.42 2l2.6-3.56C43.13 1.02 40.16-.01 37.09 0c-5.22 0-9.15 3.4-9.15 8.1 0 5.34 4.9 7.05 9 8.22s6.12 2.35 9 6.24c2.69 3.67 6.99 5.82 11.54 5.79 5.83 0 9.84-3 9.84-8-.06-2.86-1.52-5.61-6.78-7.84z"/></g></symbol>
+</svg>
+
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+
+<header class="hdr" data-header>
+  <div class="hdr__meta">
+    <div class="wrap hdr__meta-in">
+      <nav aria-label="Geschäftsbereiche">
+        <ul class="meta-list">
+          <li><a href="https://www.css.ch/de/privatkunden.html" aria-current="page">Privatkunden</a></li>
+          <li><a href="https://www.css.ch/de/leistungserbringer.html">Leistungserbringer</a></li>
+          <li><a href="https://www.css.ch/de/ueber-css.html">Die CSS</a></li>
+        </ul>
+      </nav>
+      <div class="meta-right">
+        <a href="https://www.css.ch/de/privatkunden/schnell-erledigt/kontakt.html">Kontakt</a>
+        <ul class="lang" aria-label="Sprachnavigation">
+          <li><span aria-current="true" title="Ausgewählte Sprache: Deutsch">de</span></li>
+          <li><a href="https://www.css.ch/fr/clients-prives.html" lang="fr" title="Changer en français">fr</a></li>
+          <li><a href="https://www.css.ch/it/clienti-privati.html" lang="it" title="Passa al italiano">it</a></li>
+          <li><a href="https://www.css.ch/en/private-customers.html" lang="en" title="Change to english">en</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="hdr__main">
+    <div class="wrap hdr__main-in">
+      <a class="logo" href="#top" aria-label="CSS – Privatkunden" data-logo><svg viewBox="0 0 68 29" aria-hidden="true"><g fill="#00A4E0"><path d="M36.93 23.69c-2.23 0-4.49-1.46-6.07-2.51a8.54 8.54 0 0 0-4.86-1.7c-1.8.07-3.55.67-5 1.74-1.79 1.09-3.57 2.39-7 2.39-5.83 0-9.15-4-9.15-9.56a8.923 8.923 0 0 1 8.54-9.3c.15-.01.31-.01.46-.01 2.68-.14 5.31.78 7.33 2.55l2.67-3.81c-2.8-2.34-6.35-3.57-10-3.48C6.3-.1.1 5.93 0 13.48v.57c0 8.34 5.71 14.3 14 14.3 2.77-.03 5.47-.84 7.79-2.35 1.33-.85 2.59-1.87 4-1.87s2.14.49 3.92 1.67 4.13 2.55 6.81 2.55c2.67-.02 5.24-1 7.25-2.76l-2.64-3.4a6.403 6.403 0 0 1-4.2 1.5z"/><path d="m60.54 12.51-3-1.25c-2.39-1-3.92-1.66-3.92-3.48s1.7-3.29 4.85-3.29c1.98.05 3.89.75 5.43 2l2.59-3.56A13.41 13.41 0 0 0 58.07 0c-5.22 0-9.15 3.4-9.15 8.1 0 3.81 3.16 5.87 6 7.13l1.78.77c3.93 1.7 5.71 2.34 5.71 4.45 0 1.78-1.66 3.28-4.86 3.28-3.64 0-6.23-2.19-8.5-4.94-3.16-3.64-5.31-5.43-10-6.76-5-1.38-6.4-2.31-6.4-4.25 0-1.79 1.7-3.29 4.86-3.29 1.98.05 3.88.76 5.42 2l2.6-3.56C43.13 1.02 40.16-.01 37.09 0c-5.22 0-9.15 3.4-9.15 8.1 0 5.34 4.9 7.05 9 8.22s6.12 2.35 9 6.24c2.69 3.67 6.99 5.82 11.54 5.79 5.83 0 9.84-3 9.84-8-.06-2.86-1.52-5.61-6.78-7.84z"/></g></svg></a>
+      <script>/* Logo zeichnet sich: Längen vor dem ersten Bild setzen, damit nichts aufblitzt */
+      (function(){var l=document.querySelector("[data-logo]");if(!l||matchMedia("(prefers-reduced-motion: reduce)").matches)return;l.querySelectorAll("path").forEach(function(p){p.style.setProperty("--len",Math.ceil(p.getTotalLength()+1))});l.classList.add("is-drawing");})();</script>
+
+      <nav class="nav" aria-label="Menü" data-nav>
+        <ul class="nav__list">
+          <!-- Richtig versichert -->
+          <li class="nav__item">
+            <button class="nav__btn" type="button" aria-expanded="false" aria-controls="mm-1" data-mm>Richtig versichert<svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+            <div class="mm" id="mm-1" hidden>
+              <div class="wrap mm__in">
+                <a class="mm__overview" href="https://www.css.ch/de/privatkunden/richtig-versichert.html">Richtig versichert<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <div class="mm__cols">
+                  <div class="mm__col">
+                    <a class="mm__h" href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse.html">Krankenkasse</a>
+                    <a class="mm__sub" href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/grundversicherung.html">Grundversicherung</a>
+                    <ul>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/grundversicherung/hausarztmodell.html">Hausarzt-Modell</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/grundversicherung/hmo-modell.html">HMO-Modell</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/grundversicherung/multimed.html">Multimed</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/grundversicherung/telmed.html">Telmed</a></li>
+                    </ul>
+                    <a class="mm__sub" href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/zusatzversicherungen.html">Zusatzversicherung</a>
+                    <ul>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/zusatzversicherungen/ambulantversicherung.html">Ambulant-Versicherung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/zusatzversicherungen/spitalversicherung.html">Spitalversicherung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/zusatzversicherungen/alternativversicherung.html">Alternativ-Versicherung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/zusatzversicherungen/zahnversicherung.html">Zahnversicherung</a></li>
+                    </ul>
+                  </div>
+                  <div class="mm__col">
+                    <a class="mm__h" href="https://www.css.ch/de/privatkunden/richtig-versichert/weitere-versicherungen.html">Weitere Versicherungen</a>
+                    <ul>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/weitere-versicherungen/reiseversicherung.html">Reiseversicherung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/weitere-versicherungen/haftpflichtversicherung.html">Haftpflichtversicherung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/weitere-versicherungen/hausratversicherung.html">Hausratversicherung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/weitere-versicherungen/gebaeudeversicherung.html">Gebäudeversicherung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/weitere-versicherungen/rechtsschutzversicherung.html">Rechtsschutzversicherung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/weitere-versicherungen/uti-kti.html">Versicherung bei Tod oder Invalidität</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/weitere-versicherungen/vorsorge.html">Vorsorge</a></li>
+                    </ul>
+                  </div>
+                  <div class="mm__col">
+                    <a class="mm__h" href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/sparen-optimieren.html">Sparen &amp; optimieren</a>
+                    <ul>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/sparen-optimieren/enjoy365.html">Gesundheits-Shop enjoy365</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/sparen-optimieren/coin.html">CSS Coin für gesunde Einkäufe</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/sparen-optimieren/rahmenvertrag-krankenzusatzversicherung.html">Rabatte dank Arbeitgeber / Verein</a></li>
+                    </ul>
+                  </div>
+                  <div class="mm__col">
+                    <a class="mm__h" href="https://www.css.ch/de/privatkunden/richtig-versichert/gut-zu-wissen.html">Gut zu wissen</a>
+                    <ul>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/gut-zu-wissen/versicherungstipps.html">Versicherungstipps</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/gut-zu-wissen/rechnung-zahlung.html">Rechnung &amp; Zahlung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/gut-zu-wissen/vertrag-abschluss.html">Vertrag &amp; Police</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Schnell erledigt -->
+          <li class="nav__item">
+            <button class="nav__btn" type="button" aria-expanded="false" aria-controls="mm-2" data-mm>Schnell erledigt<svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+            <div class="mm" id="mm-2" hidden>
+              <div class="wrap mm__in">
+                <a class="mm__overview" href="https://www.css.ch/de/privatkunden/schnell-erledigt.html">Schnell erledigt<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <div class="mm__cols">
+                  <div class="mm__col">
+                    <a class="mm__h" href="https://www.css.ch/de/privatkunden/schnell-erledigt/selber-erledigen.html">Selber erledigen</a>
+                    <a class="mm__sub" href="https://www.css.ch/de/privatkunden/schnell-erledigt/selber-erledigen/melden.html">Etwas melden</a>
+                    <ul>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/selber-erledigen/melden/adressaenderung.html">Adresse ändern</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/selber-erledigen/melden/unfall.html">Unfall melden</a></li>
+                    </ul>
+                    <a class="mm__sub" href="https://www.css.ch/de/privatkunden/schnell-erledigt/selber-erledigen/versicherung-anpassen.html">Versicherung anpassen</a>
+                    <ul>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/selber-erledigen/versicherung-anpassen/franchise-aendern.html">Franchise ändern</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/selber-erledigen/versicherung-anpassen/versicherungsmodell-wechseln.html">Modell wechseln</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/selber-erledigen/versicherung-anpassen/arzt-wechseln.html">Hausarzt wechseln</a></li>
+                    </ul>
+                    <a class="mm__sub" href="https://www.css.ch/de/privatkunden/schnell-erledigt/selber-erledigen/bestellen.html">Bestellung &amp; Download</a>
+                  </div>
+                  <div class="mm__col">
+                    <a class="mm__h" href="https://www.css.ch/de/privatkunden/schnell-erledigt/hilfe-erhalten.html">Hilfe erhalten</a>
+                    <ul>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/hilfe-erhalten/leistungscheck.html">Was zahlt die CSS?</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/hilfe-erhalten/frage-leistungen.html">Frage zu Leistungen</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/hilfe-erhalten/frage-rechnung.html">Frage zur Rechnung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/hilfe-erhalten/allgemeine-frage.html">Allgemeine Frage</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/hilfe-erhalten/medizinische-beratung.html">Medizinische Hilfe</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/hilfe-erhalten/beraten.html">Versicherungs-Beratung</a></li>
+                    </ul>
+                  </div>
+                  <div class="mm__col">
+                    <a class="mm__h" href="https://www.css.ch/de/privatkunden/schnell-erledigt/mycss-kundenportal.html">myCSS Kundenportal</a>
+                    <ul>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/mycss-kundenportal/mycss-app.html">myCSS-App</a></li>
+                    </ul>
+                    <a class="mm__h" href="https://www.css.ch/de/privatkunden/schnell-erledigt/agenturen.html">Agentur in Ihrer Nähe</a>
+                  </div>
+                  <div class="mm__col">
+                    <a class="mm__h" href="https://www.css.ch/de/privatkunden/schnell-erledigt/vorteile.html">Von Vorteilen profitieren</a>
+                    <ul>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/vorteile/weiterempfehlung.html">CSS weiterempfehlen</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/vorteile/mitglied-css-verein.html">Mitglied CSS Verein</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Gesundheit stärken -->
+          <li class="nav__item">
+            <button class="nav__btn" type="button" aria-expanded="false" aria-controls="mm-3" data-mm>Gesundheit stärken<svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+            <div class="mm" id="mm-3" hidden>
+              <div class="wrap mm__in">
+                <a class="mm__overview" href="https://www.css.ch/de/privatkunden/meine-gesundheit.html">Gesundheit stärken<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <div class="mm__cols mm__cols--teaser">
+                  <div class="mm__col">
+                    <ul class="mm__big">
+                      <li><a href="https://www.css.ch/de/privatkunden/meine-gesundheit/gesundheit-foerdern.html">Gesundheits­förderung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/meine-gesundheit/beratung.html">Gesundheits-Beratung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/meine-gesundheit/ernaehrung.html">Ernährung</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/meine-gesundheit/bewegung.html">Bewegung</a></li>
+                    </ul>
+                  </div>
+                  <div class="mm__col">
+                    <ul class="mm__big">
+                      <li><a href="https://www.css.ch/de/privatkunden/meine-gesundheit/psyche.html">Psyche</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/meine-gesundheit/koerper.html">Körper</a></li>
+                      <li><a href="https://www.css.ch/de/privatkunden/meine-gesundheit/familie.html">Familie</a></li>
+                    </ul>
+                  </div>
+                  <a class="mm__teaser" href="https://www.css.ch/de/privatkunden/meine-gesundheit/psyche/stress/mental-load.html">
+                    <img src="https://cssversicherung.scene7.com/is/image/csskrankenversicherung/frau-kind-sofa-indoor-wohnzimmer-alltag-ueberfordert-stress-waesche-korb-haushalt-1390098995:image-16-9?wid=600&fit=constrain,0&resMode=sharp2&noC=9509863499" alt="" loading="lazy">
+                    <span class="mm__teaser-t">Mental Load</span>
+                    <span class="mm__teaser-l">Termine, Einkäufe, Organisation: Wie sieht mentale Belastung in Privatleben und Arbeit aus?</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="svc">
+        <div class="search" data-search>
+          <form class="search__form" role="search" data-search-form>
+            <label class="sr-only" for="search-q">Angebote, Themen, etc.</label>
+            <input class="search__input" id="search-q" type="search" placeholder="Angebote, Themen, etc." autocomplete="off" tabindex="-1">
+            <button class="svc__icon search__btn" type="button" aria-label="Suche" aria-expanded="false" aria-controls="search-pop" data-search-btn><svg aria-hidden="true"><use href="#i-search"/></svg></button>
+          </form>
+          <div class="search__pop" id="search-pop" hidden>
+            <p class="search__h">Häufig gesucht</p>
+            <ul>
+              <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/hilfe-erhalten/leistungscheck/ausland.html">Was zahlt die Kranken­kasse im Ausland?</a></li>
+              <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/gut-zu-wissen/phishing-mails.html">Phishing Mails – Vorsicht vor Daten-Diebstahl</a></li>
+            </ul>
+          </div>
+        </div>
+        <a class="btn btn--primary btn--sm" href="https://my.css.ch?lang=de&amp;tid=91"><svg aria-hidden="true"><use href="#i-user"/></svg>myCSS</a>
+        <button class="svc__icon svc__burger" type="button" aria-label="Menü" aria-expanded="false" data-burger><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+
+
+  <!-- 1 · Hero: active365 (D5, D6) -->
+  <section class="hero" aria-labelledby="hero-t">
+    <div class="wrap">
+      <div class="hero__frame" data-note="D5" data-note-text="Die Kachel sitzt unten rechts und ragt unter das Bild hinaus, statt es zu überdecken. Der Bildausschnitt ist so gesetzt, dass Hände und Handy frei bleiben.">
+        <div class="hero__media">
+          <img src="https://cssversicherung.scene7.com/is/image/csskrankenversicherung/css-hauptsitz-luzern-eingang-mitarbeitende-draussen-team-laufen-lf243841?wid=1600&amp;fit=constrain,0&amp;resMode=sharp2" alt="Mitarbeitende gehen vor dem Eingang des CSS-Hauptsitzes in Luzern." fetchpriority="high" data-hero-img style="--focus: 30% 55%">
+        </div>
+        <div class="hero__tile">
+          <p class="label label--light">Gesundheits-App active365</p>
+          <h2 class="hero__t" id="hero-t">Bis zu CHF 400 verdienen.</h2>
+          <a class="btn btn--white btn--lg" href="https://www.css.ch/de/privatkunden/meine-gesundheit/gesundheit-foerdern/active365.html" data-note="D6" data-note-text="«Vorteile entdecken» ist jetzt ein Pill-Button, 48 px hoch, direkt unter dem Titel.">Vorteile entdecken<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <button class="hero__phone-btn" type="button" aria-label="Handy in 3D zeigen" aria-pressed="false" data-phone-btn hidden><svg aria-hidden="true"><use href="#i-mobile"/></svg></button>
+          <div class="hero__phone" data-phone3d aria-hidden="true" hidden></div>
+          <div class="hero__phone-stage" data-phone-stage role="img" aria-label="Handy mit der App active365, in 3D" hidden></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · Prämienrechner -->
+  <section class="sec sec--white sec--tight" aria-labelledby="calc-t">
+    <div class="wrap">
+      <div class="calc reveal">
+        <h2 class="calc__t" id="calc-t">Krankenkassen-Prämien auf einen Blick</h2>
+        <form class="calc__form" action="https://calculator.css.ch/start" method="get" target="_blank">
+          <input type="hidden" name="lang" value="de">
+          <fieldset class="calc__field calc__field--sex">
+            <legend>Geschlecht</legend>
+            <div class="seg">
+              <label><input type="radio" name="g" value="m"><span>männlich</span></label>
+              <label><input type="radio" name="g" value="w"><span>weiblich</span></label>
+              <label><input type="radio" name="g" value="u"><span>vorgeburtlich</span></label>
+            </div>
+          </fieldset>
+          <label class="calc__field">
+            <span>Geburtsdatum</span>
+            <input type="text" inputmode="numeric" placeholder="TT.MM.JJJJ" autocomplete="bday">
+          </label>
+          <label class="calc__field">
+            <span>PLZ / Ort</span>
+            <input type="text" autocomplete="postal-code">
+          </label>
+          <button class="btn btn--gradient btn--lg calc__go" type="submit">Prämie berechnen</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · Das könnte Sie interessieren (Punkt 8) -->
+  <section class="sec sec--warm" aria-labelledby="int-t">
+    <div class="wrap">
+      <header class="sec__head reveal">
+        <span class="sec__num" aria-hidden="true">01</span>
+        <h2 id="int-t">Das könnte Sie interessieren</h2>
+      </header>
+      <div class="grid-3" data-note="8" data-note-text="Karten mit Fläche und 12 px Radius: die ganze Karte ist klickbar, mit sanftem Anheben beim Hover.">
+        <a class="card reveal" href="https://www.css.ch/de/privatkunden/meine-gesundheit/psyche/stress/anti-stress-coaching.html">
+          <div class="card__img"><img src="https://cssversicherung.scene7.com/is/image/csskrankenversicherung/frau-pflanzen-entspannt-relaxt-1382265502:image-16-9?wid=800&fit=constrain,0&resMode=sharp2&noC=7192680930" alt="In ihrer Wohnung giesst eine Frau entspannt die Pflanzen." loading="lazy"></div>
+          <div class="card__body">
+            <h3>Anti-Stress-Coaching</h3>
+            <p>Lernen Sie mit Belastungen und Herausforderungen besser umzugehen.</p>
+            <span class="link">Angebot ansehen<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="card reveal" href="https://www.css.ch/de/privatkunden/richtig-versichert/gut-zu-wissen/gesundheits-netzwerke.html">
+          <div class="card__img"><img src="https://cssversicherung.scene7.com/is/image/csskrankenversicherung/frau-patientin-besprechung-sitzung-coaching-therapie-sofa-2220264717:image-16-9?wid=800&fit=constrain,0&resMode=sharp2&noC=4057979934" alt="Eine Frau sitz während dem Coaching in einem gemütlichen Besprechungs-Zimmer auf dem Sofa und spricht mit ihrer Therapeutin." loading="lazy"></div>
+          <div class="card__body">
+            <h3>Gesundheits-Netzwerke</h3>
+            <p>Schneller Zugang zur Be­handlung und jederzeit optimal begleitet – in Ihrer Region.</p>
+            <span class="link">Angebot entdecken<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="card reveal" href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/sparen-optimieren/praemienverbilligung.html">
+          <div class="card__img"><img src="https://cssversicherung.scene7.com/is/image/csskrankenversicherung/geld-franken-portemonnaie-sparen-kaufen-1135797115:image-16-9?wid=800&fit=constrain,0&resMode=sharp2&noC=5772431132" alt="Frau bezahlt mit Geld aus Portemonnaie" loading="lazy"></div>
+          <div class="card__body">
+            <h3>Prämienverbilligung nutzen</h3>
+            <p>Je nach Einkommen beteiligt sich Ihr Kanton an der Prämie.</p>
+            <span class="link">Verbilligung prüfen<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · myCSS-App -->
+  <section class="sec sec--white" aria-labelledby="app-t">
+    <div class="wrap split">
+      <div class="split__media reveal">
+        <img src="https://cssversicherung.scene7.com/is/image/csskrankenversicherung/mycss-app-keyvisual-de:image-4-3?wid=1000&fit=constrain,0&resMode=sharp2&noC=5391020109" alt="Ein Mann hält ein Handy und betrachtet die myCSS-App." loading="lazy">
+      </div>
+      <div class="split__text reveal">
+        <p class="label">Einfacher geht's nicht.</p>
+        <h2 id="app-t">myCSS-App entdecken</h2>
+        <p class="lead">Rechnungen einreichen oder sehen, was die CSS übernimmt.</p>
+        <div class="stores">
+          <a class="btn btn--outline" href="https://apps.apple.com/ch/app/mycss/id1133551270">Apple App Store</a>
+          <a class="btn btn--outline" href="https://play.google.com/store/apps/details?id=ch.css.mycss">Google Play Store</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · Beliebt bei unseren Versicherten -->
+  <section class="sec sec--warm" aria-labelledby="pop-t">
+    <div class="wrap">
+      <header class="sec__head reveal">
+        <span class="sec__num" aria-hidden="true">02</span>
+        <h2 id="pop-t">Beliebt bei unseren Versicherten</h2>
+      </header>
+      <div class="grid-3">
+        <div class="linkbox reveal">
+          <h3>Online-Services</h3>
+          <ul>
+            <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/selber-erledigen/melden/adressaenderung.html">Adresse ändern<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt/selber-erledigen/melden/unfall.html">Unfall melden<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/gut-zu-wissen/rechnung-zahlung/rechnung-einreichen.html">Rechnung einreichen<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="linkbox reveal">
+          <h3>Kundenvorteile</h3>
+          <ul>
+            <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/sparen-optimieren/coin.html">CSS Coin für gesunde Einkäufe<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a href="https://www.css.ch/de/privatkunden/meine-gesundheit/gesundheit-foerdern/active365.html">Belohnungs-App active365<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/sparen-optimieren/enjoy365.html">Gesundheits-Shop enjoy365<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="linkbox reveal">
+          <h3>Übersicht</h3>
+          <ul>
+            <li><a href="https://www.css.ch/de/privatkunden/richtig-versichert.html">Richtig versichert<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a href="https://www.css.ch/de/privatkunden/schnell-erledigt.html">Schnell erledigt<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a href="https://www.css.ch/de/privatkunden/meine-gesundheit.html">Gesundheit stärken<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · Most Trusted Brand -->
+  <section class="sec sec--white" aria-labelledby="mtb-t">
+    <div class="wrap split split--rev">
+      <div class="split__media split__media--contain reveal">
+        <img src="https://cssversicherung.scene7.com/is/image/csskrankenversicherung/most-trusted-brand-teaser-de:image-4-3?wid=1000&fit=constrain,0&resMode=sharp2&noC=2895250664" alt="Most Trusted Brand Logo 2026" loading="lazy">
+      </div>
+      <div class="split__text reveal">
+        <p class="label">Most Trusted Brand 2026</p>
+        <h2 id="mtb-t">Nr. 1 Krankenkasse Ihres Vertrauens</h2>
+        <p class="lead">Die CSS ist die vertrauenswürdigste Marke in der Kategorie «Krankenkasse».</p>
+        <a class="btn btn--primary btn--lg" href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse.html#mtb">Krankenkasse Ihres Vertrauens</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · Einleitung (H1) – Punkt 7: Fliesstext in Navy -->
+  <section class="sec sec--warm intro" aria-labelledby="h1">
+    <div class="wrap">
+      <div class="intro__in reveal" data-note="7" data-note-text="Fliesstext in Navy #00327D, 17 px, Gewicht 300. Das Hellblau #4D70A4 bleibt nur für Metatext.">
+        <h1 id="h1">CSS. Kranken­kasse &amp; Gesund­heits­partnerin.</h1>
+        <p class="lead">Gesund sein, gesund werden, mit einer Krankheit besser leben. Wir sind für Sie da als leistungsstarke und kompetente Krankenkasse. So begleiten wir Sie in allen Lebenslagen.</p>
+        <a class="btn btn--primary btn--lg" href="https://www.css.ch/de/privatkunden/meine-gesundheit/beratung.html">Gut beraten</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · Gesundheits-Themen (Inhalt auf css.ch personalisiert; hier die vier neuesten Artikel) -->
+  <section class="sec sec--white" aria-labelledby="gt-t">
+    <div class="wrap">
+      <header class="sec__head reveal" data-note="D2" data-note-text="Abschnitte wechseln zwischen Weiss und Warmweiss, jeder Titel hat eine kleine Nummer, und überall gilt derselbe Abstand (96 px, mobil 64 px). Dazu kommen der kompakte Sticky-Header und die Brotkrumen.">
+        <span class="sec__num" aria-hidden="true">03</span>
+        <h2 id="gt-t">Gesundheits-Themen</h2>
+      </header>
+      <div class="topics">
+        <a class="topic topic--hl reveal" href="https://www.css.ch/de/privatkunden/meine-gesundheit/psyche/stress/mental-load.html">
+          <img src="https://cssversicherung.scene7.com/is/image/csskrankenversicherung/frau-kind-sofa-indoor-wohnzimmer-alltag-ueberfordert-stress-waesche-korb-haushalt-1390098995:image-1-1?wid=1200&fit=constrain,0&resMode=sharp2&noC=9509863499" alt="Eine Frau sitzt erschöpft mit ihrem Kind auf dem Sofa und neben ihr steht ein voller Korb mit Wäsche, die sie zusammenfalten muss." loading="lazy">
+          <div class="topic__body">
+            <h3>Mental Load</h3>
+            <p>Termine, Einkäufe, Organisation: Wie sieht mentale Belastung in Privatleben und Arbeit aus?</p>
+            <span class="link">Belastung reduzieren<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="topic reveal" href="https://www.css.ch/de/privatkunden/meine-gesundheit/koerper/frauengesundheit/zyklus-ernaehrung.html">
+          <img src="https://cssversicherung.scene7.com/is/image/csskrankenversicherung/frau-hunger-energie-ernaherung-kueche-kochen-topf-gemuese-1323846396:image-16-9?wid=800&fit=constrain,0&resMode=sharp2&noC=4190840194" alt="Eine Frau mit Kochschürze steht in der Küche und bereitet eine Mahlzeit mit viel Gemüse zu." loading="lazy">
+          <div class="topic__body">
+            <h3>Frauenzyklus &amp; Ernährung</h3>
+            <p>Wie der weibliche Zyklus den Hunger, die Energie und die Ernährung beeinflusst.</p>
+            <span class="link">Sinnvolle Tipps<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="topic reveal" href="https://www.css.ch/de/privatkunden/meine-gesundheit/koerper/grippe-erkaeltung/sinnvolle-grippeimpfung.html">
+          <img src="https://cssversicherung.scene7.com/is/image/csskrankenversicherung/sinnvolle-grippeimpfung-frau-krank-bett-smartphone-medizin-1213760977:image-16-9?wid=800&fit=constrain,0&resMode=sharp2&noC=2249772463" alt="Eine Frau liegt krank im Bett und schaut aus dem Fenster." loading="lazy">
+          <div class="topic__body">
+            <h3>Grippe-Impfung</h3>
+            <p>Sich gegen Grippe impfen lassen oder nicht? Für wen der Schutz sinnvoll ist.</p>
+            <span class="link">Ja oder nein?<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="topic reveal" href="https://www.css.ch/de/privatkunden/meine-gesundheit/koerper/frauengesundheit/beckenbodentraining.html">
+          <img src="https://cssversicherung.scene7.com/is/image/csskrankenversicherung/frau-gymnastik-training-dehnen-uebung-matte-sport-indoor:image-16-9?wid=800&fit=constrain,0&resMode=sharp2&noC=0688846368" alt="Eine junge Frau liegt entspannt auf der Trainings-Matte, dehnt sich und hat die Augen geschlossen." loading="lazy">
+          <div class="topic__body">
+            <h3>Beckenboden trainieren</h3>
+            <p>Mit diesen Übungen kräftigen Frauen ihren Beckenboden gezielt in jeder Lebensphase.</p>
+            <span class="link">Zum Training<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 · CSS aus gutem Grund -->
+  <section class="sec sec--warm" aria-labelledby="why-t">
+    <div class="wrap">
+      <header class="sec__head reveal" data-note="D1" data-note-text="Ein 12-Spalten-Raster, max. 1280 px, Aussenrand 32 px (mobil 20 px). Alle Inhalte stehen an derselben Kante, der Text ist linksbündig und höchstens etwa 70 Zeichen breit.">
+        <span class="sec__num" aria-hidden="true">04</span>
+        <div>
+          <p class="label">Ihre Vorteile</p>
+          <h2 id="why-t">CSS aus gutem Grund</h2>
+        </div>
+      </header>
+      <div class="grid-3 why">
+        <a class="why__card reveal" href="https://www.css.ch/de/privatkunden/schnell-erledigt/mycss-kundenportal.html">
+          <h3>Kundenportal myCSS</h3>
+          <p>Alles einfach digital erledigen und den Überblick behalten.</p>
+          <span class="link">Vorteile entdecken<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="why__card reveal" href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/sparen-optimieren/gesundheitsfoerderung.html">
+          <h3>Bis CHF 1'200 für Sie</h3>
+          <p>Wir fördern Ihre Gesundheit mit bis zu CHF 1'200 pro Jahr.</p>
+          <span class="link">Beitrag erhalten<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="why__card reveal" href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/sparen-optimieren/enjoy365.html">
+          <h3>Gesundheits-Shop</h3>
+          <p>Profitieren Sie von attraktiven Angeboten und Top-Deals.</p>
+          <span class="link">Mit enjoy365 sparen<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="why__card reveal" href="https://www.css.ch/de/privatkunden/meine-gesundheit/beratung/medizinischer-rat-24h.html">
+          <h3>24h medizinisch betreut</h3>
+          <p>Tag und Nacht kostenlose Beratung – weltweit.</p>
+          <span class="link">Gut beraten<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="why__card reveal" href="https://www.css.ch/de/privatkunden/richtig-versichert/krankenkasse/sparen-optimieren/coin.html">
+          <h3>CSS Coin</h3>
+          <p>In Ihrer Region einkaufen und 30% weniger zahlen.</p>
+          <span class="link">Mehr erfahren<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="why__card reveal" href="https://www.css.ch/de/privatkunden/schnell-erledigt/agenturen.html">
+          <h3>Persönlich beraten</h3>
+          <p>2'800 Mitarbeitende sind mit Begeisterung für Sie da.</p>
+          <span class="link">Berater finden<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer (D3): volle Breite, schliesst die Seite ab -->
+<footer class="ftr" data-note="D3" data-note-text="Navy-Footer über die volle Breite, der die Seite abschliesst. Social- und Rechtslinks liegen in einer dunkleren Leiste darin, ohne Weissraum darunter.">
+  <h2 class="sr-only">Footer</h2>
+  <div class="wrap ftr__cols">
+    <div class="ftr__col">
+      <h3>Agentur finden</h3>
+      <p>Die CSS ist ganz in Ihrer Nähe.</p>
+      <a class="btn btn--white" href="https://www.css.ch/de/privatkunden/schnell-erledigt/agenturen.html">CSS-Agenturen</a>
+    </div>
+    <div class="ftr__col">
+      <h3>Hilfe erhalten</h3>
+      <p>Kundenservice-Center<br><span class="ftr__meta">Mo–Fr, 8 bis 18 Uhr</span></p>
+      <a class="ftr__tel" href="tel:0844277277"><svg aria-hidden="true"><use href="#i-phone"/></svg>0844 277 277</a>
+      <p>24h medizinische Beratung</p>
+      <a class="ftr__tel" href="tel:0041582777777"><svg aria-hidden="true"><use href="#i-phone"/></svg>+41 58 277 77 77</a>
+    </div>
+    <div class="ftr__col">
+      <h3>Gesund leben</h3>
+      <p>Tipps, Wissen und Übungen für Sie.</p>
+      <a class="btn btn--white" href="https://www.css.ch/de/privatkunden/schnell-erledigt/newsletter-abonnieren.html">Newsletter abonnieren</a>
+    </div>
+    <div class="ftr__col">
+      <h3>Mehr erfahren</h3>
+      <ul class="ftr__links">
+        <li><a href="https://www.css.ch/de/ueber-css/arbeiten.html">Arbeiten bei der CSS</a></li>
+        <li><a href="https://www.css.ch/de/ueber-css/story/medien-publikationen/medien.html">Medien</a></li>
+        <li><a href="https://www.css.ch/de/ueber-css/story/unternehmen/css-gruppe.html">CSS Gruppe</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ftr__bar">
+    <div class="wrap ftr__bar-in">
+      <ul class="social">
+        <li><a href="https://www.instagram.com/css_deutsch/" aria-label="CSS auf Instagram folgen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></a></li>
+        <li><a href="https://www.facebook.com/css.gesundheitspartnerin" aria-label="CSS auf Facebook folgen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21z" fill="currentColor"/></svg></a></li>
+        <li><a href="https://open.spotify.com/show/71NAPhC5f2uyIPBpo18555" aria-label="CSS-Podcast auf Spotify hören"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7.5 9.5c3-1 6.5-.7 9 .8M8 12.6c2.5-.7 5.2-.4 7.4.8M8.6 15.4c2-.5 3.9-.3 5.6.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a></li>
+        <li><a href="https://www.youtube.com/c/cssch" aria-label="CSS auf YouTube folgen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a></li>
+        <li><a href="https://ch.linkedin.com/company/css_ch" aria-label="CSS auf Linkedin folgen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9.5" width="3.2" height="10" fill="currentColor"/><circle cx="5.6" cy="5.8" r="1.9" fill="currentColor"/><path d="M10 9.5h3v1.5c.6-1 1.8-1.8 3.4-1.8 2.6 0 3.6 1.6 3.6 4.4v5.9h-3.2v-5.3c0-1.4-.4-2.3-1.7-2.3s-1.9 1-1.9 2.3v5.3H10z" fill="currentColor"/></svg></a></li>
+        <li><a href="https://www.tiktok.com/@cssgesundheitspartnerin?lang=de-DE" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3-3.46V8.1A6.5 6.5 0 1 0 17 14.5V8.6a6.8 6.8 0 0 0 4 1.3v-3A4.1 4.1 0 0 1 17 3z" fill="currentColor"/></svg></a></li>
+      </ul>
+      <p class="ftr__proposal">Inoffizieller Gestaltungsvorschlag · keine Seite der CSS · <a href="vergleich.html">Vorher / Nachher</a></p>
+      <ul class="legal">
+        <li><a href="https://www.css.ch/de/ueber-css/story/unternehmen/css-gruppe/privacy-policy.html">Cookie Policy</a></li>
+        <li><a href="https://www.css.ch/de/ueber-css/story/unternehmen/css-gruppe/rechtliche-hinweise.html">Rechtliche Hinweise</a></li>
+        <li><a href="https://www.css.ch/de/ueber-css/story/unternehmen/css-gruppe/datenschutz.html">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
+<script src="app.js" defer></script>
+</body>
+</html>

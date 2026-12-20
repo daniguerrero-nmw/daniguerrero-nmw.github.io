@@ -1,0 +1,13 @@
+# Copia privada: las paginas llevan noindex (tienen que poder leerlo); imagenes, videos y PDF, bloqueados
+User-agent: *
+Disallow: /img/
+Disallow: /docs/
+Disallow: /cv/
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: PerplexityBot
+User-agent: Bytespider
+Disallow: /

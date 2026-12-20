@@ -1,0 +1,59 @@
+/* CSS-Redesign-Vorschlag – Design-Tokens (eine Datei, für weitere Seiten wiederverwendbar).
+   Werte aus dem Dossier, Abschnitt 6 und 10 (gelesen von css.ch am 6.12.2026). */
+:root {
+  /* Farben – keine neuen Farben */
+  --c-cyan: #00A4E0;
+  --c-navy: #00327D;
+  --c-blue: #0078BB;
+  --c-meta: #4D70A4;
+  --c-warm: #F7F7F4;
+  --c-warm-2: #F2F2ED;
+  --c-line: #D6D6D6;
+  --c-white: #FFFFFF;
+  --c-navy-dark: #00276A;          /* Navy, abgedunkelt: nur Footer-Leiste */
+  --gradient-brand: linear-gradient(135deg, #00327D 20%, #0078BB 70%, #00A4E0 100%);
+
+  /* Schrift – Museo Sans lizenziert; Stand-in: Mulish (Google Fonts) */
+  --font: "Museo Sans", "MuseoSans", "Mulish", Helvetica, Arial, sans-serif;
+  --fw-light: 300;
+  --fw-medium: 500;
+  --fw-bold: 700;
+  --fs-body: 1.0625rem;            /* 17 px */
+  --fs-meta: .9375rem;             /* 15 px */
+  --fs-label: .75rem;              /* 12 px */
+  --fs-h3: 1.25rem;                /* 20 px */
+  --fs-h2: clamp(1.75rem, 1.2rem + 1.6vw, 2.5rem);   /* 28 → 40 px */
+  --fs-h1: clamp(2.125rem, 1.4rem + 2.2vw, 3rem);    /* 34 → 48 px */
+  --lh-body: 1.7;
+  --measure: 70ch;
+
+  /* Raster und Abstand */
+  --grid-max: 1280px;
+  --gutter: 32px;                  /* Aussenrand Desktop */
+  --gap: 24px;
+  --space-section: 96px;
+  --radius-pill: 3rem;
+  --radius-card: 12px;
+  --radius-hero: 24px;
+  --radius-img: 8px;
+  --header-h: 76px;
+  --header-h-small: 60px;
+  --target: 44px;
+
+  /* Bewegung – nichts über 300 ms */
+  --ease: cubic-bezier(.4, 0, .2, 1);
+  --motion-fast: 150ms var(--ease);
+  --motion-reveal: 280ms ease-out;
+  --shadow-card: 0 1px 2px rgba(0, 50, 125, .06), 0 8px 24px rgba(0, 50, 125, .08);
+}
+
+@media (max-width: 767px) {
+  :root {
+    --gutter: 20px;
+    --gap: 16px;
+    --space-section: 64px;
+    --radius-hero: 16px;
+    --header-h: 64px;
+    --header-h-small: 56px;
+  }
+}
